@@ -16,6 +16,10 @@ VALVES-E1 is a handheld embedded electronics diagnostic instrument designed to c
 
 Built around the ESP32 microcontroller, the instrument provides an integrated graphical interface, physical navigation controls and battery-powered operation, eliminating the need for a dedicated computer during routine embedded system debugging.
 
+<img width="4080" height="1836" alt="IMG_20261218_001206160_MP" src="https://github.com/user-attachments/assets/a97943e9-bf9a-4458-9a85-4a43ba1ba4e5" />
+<img width="4080" height="1836" alt="IMG_20261218_001216761_MP" src="https://github.com/user-attachments/assets/835ce97d-9cf4-48d1-8b8a-c664c1383485" />
+
+
 ## Motivation
 
 This is a quality of life tool for debugging common embedded projects. Initially I started making it simply because dealing with other microcontrollers, like STM32, was quite painful. No serial monitor, no serial plotter, and sometimes needed an oscilloscope. I could've bought a logic analyzer, but it didn't feel worth it to me.
