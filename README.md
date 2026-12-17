@@ -18,9 +18,16 @@ Built around the ESP32 microcontroller, the instrument provides an integrated gr
 
 ## Motivation
 
-Embedded system development frequently requires multiple instruments and software utilities for signal acquisition, communication protocol debugging and actuator testing.
+This is a quality of life tool for debugging common embedded projects. Initially I started making it simply because dealing with other microcontrollers, like STM32, was quite painful. No serial monitor, no serial plotter, and sometimes needed an oscilloscope. I could've bought a logic analyzer, but it didn't feel worth it to me.
 
-VALVES-E1 explores the feasibility of integrating these capabilities into a compact, affordable and standalone platform, making routine electronic diagnostics more accessible to students, researchers and embedded systems developers.
+But then again, I thought adding an OLED and ESP32, just to read stuff from another microcontroller is quite lame, and soldering it didn't feel like my money was worth it. Hence I made sure I will squeeze the silicon to the point that my project is dense with features, that will help me with ALL THE PROBLEMS which made me look lazy.
+
+VALES-E1 has 5 apps:
+1. Logic Scope
+2. UART Terminal
+3. I2C Analyzer
+4. Analog Scope
+5. PWM Generator
 
 ## Instrument Suite
 
@@ -121,18 +128,6 @@ VALVES-E1 is a functional experimental prototype rather than a calibrated commer
 - High-frequency waveform fidelity is limited by the acquisition sampling rate.
 - Input protection and measurement accuracy require further development.
 - The instrument is not designed for mains voltage measurements.
-
-## Future Development
-
-- Dedicated analog signal conditioning circuitry
-- Bipolar analog voltage acquisition
-- Improved input protection
-- Extended communication protocol support
-- Improved acquisition speed and timing accuracy
-- Custom printed circuit board
-- Improved power efficiency
-- Compact protective enclosure
-- Measurement calibration and characterisation
 
 ## Repository Scope
 
