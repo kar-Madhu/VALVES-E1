@@ -95,21 +95,6 @@ VALES-E1 has 5 apps:
 | Operating mode | Standalone |
 | Prototype development cost | Under ₹1,000 |
 
-## Performance Evaluation
-
-Preliminary digital acquisition benchmarks were conducted using externally generated PWM signals.
-
-| Input frequency | Observed frequency | Nominal duty cycle |
-|---|---|---|
-| 100 kHz | ~99.99 kHz | 50% |
-| 2 MHz | ~2.00 MHz | 50% |
-| 4 MHz | ~4.00 MHz | 50% |
-| 5 MHz | ~5.00 MHz | 50% |
-
-The acquisition subsystem demonstrated a peak sampling rate of approximately 13.3 MSa/s during dedicated benchmarking.
-
-These results represent preliminary prototype measurements. The maximum acquisition sampling rate should not be interpreted as the usable signal bandwidth or guaranteed frequency measurement accuracy.
-
 ## Design Philosophy
 
 - **Portability:** Handheld and battery-powered operation.
